@@ -6,3 +6,4 @@ This tutorial uses the following software:
 - Java 11
 - Eclipse (the "Eclipse IDE for Enterprise Java and Web Developers" package **not** the default one)
 - Apache Tomcat 9
+- Git
