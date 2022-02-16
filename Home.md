@@ -7,3 +7,4 @@ This tutorial uses the following software:
 - Eclipse (the "Eclipse IDE for Enterprise Java and Web Developers" package **not** the default one)
 - Apache Tomcat 9
 - Git
+- MySQL (this tutorial has been tested with MySQL 5.7 but 8.0 will probably also work).
