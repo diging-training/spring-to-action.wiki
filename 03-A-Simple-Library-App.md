@@ -122,4 +122,6 @@ Similar to be before, extract an interface `BookManager` and put it in the paren
 
 
 ## Tips & Tricks
+
+### Extracting Interfaces
 Eclipse makes it very easy to create interfaces for existing class. Just right-click on a class in the editor, then select "Refactor -> Extract interface...". Give the interface a name and select all method that should be part of the interface.
