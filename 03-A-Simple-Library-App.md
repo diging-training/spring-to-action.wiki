@@ -35,6 +35,8 @@ public class BookImpl {
     
     private String title;
     private String author;
+
+    private boolean available;
     
     public Long getId() {
         return id;
@@ -53,6 +55,12 @@ public class BookImpl {
     }
     public void setAuthor(String author) {
         this.author = author;
+    }
+    public boolean isAvailable() {
+        return available;
+    }
+    public void setAvailable(boolean available) {
+        this.available = available;
     }
 }
 ```
@@ -108,6 +116,7 @@ public class BookManagerImpl {
         Book book = new BookImpl();
         book.setAuthor(author);
         book.setTitle(title);
+        book.setAvailable(true);
         return bookRepo.save((BookImpl)book);
     }
 }
