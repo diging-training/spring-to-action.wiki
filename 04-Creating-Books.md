@@ -95,6 +95,45 @@ public class AddBookController {
 
 Now, if you click the "Add Book" button, you should be redirected to the add book form and a new book should be stored in the database. In the second method we added, you can see another `@RequestMapping` annotation that tells Spring the `add` method should be called when POST requests to `admin/book/add` come in. It maps the values in the form to a new `BookImpl` object and after storing the book in the database the user is redirected to `/admin/book/add`.
 
+## Book Listing
+Before we move on to borrowing books, let's add all books to our home page. Open the `HomeController` and modify it like this:
+
+```java
+@Controller
+public class HomeController {
+    
+    @Autowired
+    private BookManager bookManager;
+    
+    @RequestMapping(value = "/")
+    public String home(Model model) {
+        model.addAttribute("books", bookManager.all());
+        return "home";
+    }
+}
+```
+
+You can see that we are now retrieving all books and putting them into the model. Now, we just need to show them on the `home.html` page. Remove the jumbotron and add a list of books instead:
+```html
+<html layout:decorate="~{layouts/main}">
+  <head>
+    <title>Authority Matcher</title>
+  </head>
+  <body>
+   <div layout:fragment="content">
+      <ul class="list-group">
+        <li th:each="book : ${books}" class="list-group-item clearfix">
+            <i>[[${book.title}]]</i> by <b>[[${book.author}]]</b>
+            </div>
+        </li>
+    </ul>
+   </div>`
+  </body>
+</html>
+```
+
+You can see that there is a loop iterating over all books in the model attribute "books": `<li th:each="book : ${books}" class="list-group-item clearfix">`. This will create a new `li` element for each book. You might also notice that instead of using `th:text`, we use ``[[${book.title}]]``. This notation is an alternative to the `th:text` attribute. Anything inside the square brackets will be interpreted by Thymeleaf.
+
 
 ## Tips & Tricks
 
