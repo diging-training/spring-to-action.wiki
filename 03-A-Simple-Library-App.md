@@ -103,6 +103,13 @@ public class BookManagerImpl {
     public List<Book> all() {
         return Streamable.of(bookRepo.findAll()).stream().collect(Collectors.toList());
     }
+
+    public Book store(String author, String title) {
+        Book book = new BookImpl();
+        book.setAuthor(author);
+        book.setTitle(title);
+        return bookRepo.save((BookImpl)book);
+    }
 }
 ```
 
