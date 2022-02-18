@@ -141,5 +141,5 @@ You can see that there is a loop iterating over all books in the model attribute
 If you stopped your server for some reason, you do not have to go back to the context menu of your project and choose "Run on Server". You can simply open the server tab of Eclipse (Window > Show View > Other...) and right-click on your server to start, stop or restart it.
 
 ### Modifying Thymeleaf Pages
-When you edit a Thymeleaf template, you do not restart the server to see your changes. Simply reload the page. If the page shows up blank (all of it or partially), that typically means you have an error in your template. Thymeleaf stops rendering a page when it encounters an error.
+When you edit a Thymeleaf template, you do not restart the server to see your changes. Simply reload the page. If the page shows up blank (all of it or partially), that typically means you have an error in your template. Thymeleaf stops rendering a page when it encounters an error. You can find Thymeleaf's documentation [here](https://www.thymeleaf.org/doc/tutorials/3.0/usingthymeleaf.html).
 
