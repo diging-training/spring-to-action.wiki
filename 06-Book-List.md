@@ -21,4 +21,7 @@ This method retrieves all books with the given user as borrower. It then filter 
 ## Your Turn
 The backend should now be complete. Your turn to develop the page that lists all books a user has borrowed and lets them return books.
 
-
+A few hints:
+- There should be one controller per page.
+- You can create links in Thymeleaf via the `th:href` attribute.
+- The main menu is defined in `main.html` in the `layouts` folder.
